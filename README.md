@@ -6,6 +6,4 @@ Anyone can generate code now, me included. Knowing whether it's right is still t
 
 I work in a small team, mostly on finance and tax, where a wrong answer is worse than no answer. I studied mathematics before computer science, and I still like problems that have a right answer.
 
-Two people I look up to: Linus Torvalds, a programmer who stayed an engineer, and Gabe Newell, a programmer who built a company.
-
 [Email](mailto:HesanShariati@gmail.com) · [LinkedIn](https://www.linkedin.com/in/hesan-shariati/)
